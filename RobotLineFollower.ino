@@ -1,18 +1,6 @@
 /*
   =====================================================================
-  CHEETOBOT - LINE FOLLOWER 16 SENSOR + DASHBOARD & MENU OLED  (UI v2)
-  Target: ESP32 (Arduino-ESP32 Core 3.x)
-  Library: Adafruit GFX, Adafruit SSD1306, Wire, Preferences
-  ---------------------------------------------------------------------
-  Perubahan v2 (logika PID / profil / kalibrasi TIDAK diubah):
-   - UI OLED baru: header terbalik + ikon, menu utama model karusel ikon,
-     baris menu berikon, editor dengan slider nilai, footer petunjuk tombol
-   - Layar saat lari bisa dihemat (Setting Umum > Perangkat > Layar Lari)
-   - Wi-Fi/OTA bisa dimatikan dari menu (Perangkat > Wi-Fi OTA)
-   - Rekor waktu terbaik per indeks (tersimpan di flash)
-   - Hingga 20 checkpoint dengan pola sensor dan indeks profil per checkpoint
-   - Indeks profil boleh dipakai berulang pada checkpoint mana pun
-   - Perbaikan kecil: tombol OK di System Info, label yang terpotong
+  CHEETOBOT - LINE FOLLOWER 16 SENSOR
   =====================================================================
 */
 
