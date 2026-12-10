@@ -27,10 +27,10 @@
 
 // Isi dengan jaringan Wi-Fi yang sama dengan komputer untuk unggah OTA.
 // Jangan kirim SSID/kata sandi pribadi ke chat; ubah langsung di sketch ini.
-const char* const WIFI_SSID = "Cheetobot";
-const char* const WIFI_PASSWORD = "cheetobot";
-const char* const OTA_HOSTNAME = "CHEETOBOT";
-const char* const OTA_PASSWORD = "170709";
+const char* const WIFI_SSID = "";
+const char* const WIFI_PASSWORD = "";
+const char* const OTA_HOSTNAME = "";
+const char* const OTA_PASSWORD = "";
 
 // ===================== TIPE DATA =====================
 enum IdTombol : int8_t {
